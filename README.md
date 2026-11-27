@@ -100,13 +100,13 @@ O aplicativo está sendo desenvolvido com React Native em conjunto com o Expo, u
 
 ## 📝 Documento de Requisitos
 
-[Documento_de_Requisitos-PAED-TCC.pdf](https://github.com/user-attachments/files/27244492/Documento_de_Requisitos-PAED-TCC.pdf)
+[Documento de Requisitos PAED V.6.pdf](https://github.com/user-attachments/files/35493758/Documento.de.Requisitos.PAED.V.6.pdf)
 
 ---
 
-## 📄 Pré-Projeto
+## 📄 Projeto de Aplicação
 
-[Pré-Projeto v1.pdf](https://github.com/user-attachments/files/27244597/Pre-Projeto.v1.pdf)
+[Projeto Aplicação PAED V.2.pdf](https://github.com/user-attachments/files/35493762/Projeto.Aplicacao.PAED.V.2.pdf)
 
 ---
 
@@ -115,4 +115,7 @@ O aplicativo está sendo desenvolvido com React Native em conjunto com o Expo, u
 https://www.figma.com/make/M1I0xoCKxs4kbvxICyjnvU/PAED?t=vQ2XqCE5sy3KD8uD-1
 
 ---
+
+## TCC
+
 
